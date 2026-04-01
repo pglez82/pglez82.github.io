@@ -119,6 +119,11 @@ publications:
     intro: |
       For the last years I have being working in machine learning, especially in plankton quantification, which has resulted in a few publications in major journals.
     papers:
+      - title: "Quantification via Gaussian Latent Space Representations"
+        link: "https://www.sciencedirect.com/science/article/pii/S0893608026003473"
+        authors: Pérez-Mon, O., Del Coz, J. J., & González, P. 
+        conference: Neural Networks , 2026
+
       - title: "Kernel density estimation for multiclass quantification"
         link: "https://link.springer.com/article/10.1007/s10994-024-06726-5"
         authors: Moreo, A., González, P., Del Coz, J. J.
